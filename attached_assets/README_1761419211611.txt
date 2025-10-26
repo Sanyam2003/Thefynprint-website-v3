@@ -1,0 +1,9 @@
+The Fynprint - Revamp Project
+Files:
+- index.html (Home)
+- categories.html (Categories)
+- assist.html (Assist / Expert Help)
+- css/styles.css
+- js/main.js
+
+Open index.html in a browser to view the site locally.

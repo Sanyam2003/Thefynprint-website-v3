@@ -1,0 +1,487 @@
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>The Fynprint — Home</title>
+      <link rel="icon" type="image/png" href="https://pbs.twimg.com/profile_images/1952643242048012288/07Yc_rB4_400x400.jpg">
+      <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+    <nav>
+        <div class="logo" onclick="showPage('home')">
+            <img
+                    src="https://pbs.twimg.com/profile_images/1952643242048012288/07Yc_rB4_400x400.jpg"
+                    alt="The Fynprint Logo"
+                    class="logo-image"
+                    style="height: 40px; width: 40px; border-radius: 50%; object-fit: cover;"
+            >
+        </div>
+
+            <div class="nav-center">
+                <div class="search-container">
+                    <input
+                        type="text"
+                        class="search-input"
+                        placeholder="Search financial articles, guides..."
+                        id="searchInput"
+                        oninput="handleSearch()"
+                    />
+                    <span class="search-icon">🔍</span>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="#" onclick="showPage('home'); return false;">Home</a>
+                <a href="#" onclick="showPage('categories'); return false;">Categories</a>
+                <a href="#" onclick="showPage('assist'); return false;">Assist</a>
+                <button class="auth-btn" onclick="openModal()">Subscribe / Login</button>
+            </div>
+        </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Financial Clarity Made Simple</h1>
+                <p>Navigate your financial journey with confidence. Expert insights, personalized assistance, and comprehensive resources all in one place.</p>
+                <div class="hero-cta">
+                    <a class="primary-btn" href="/categories.html" onclick="showPage('categories'); return false;">Start Learning</a>
+                    <a class="secondary-btn" href="/assist.html" onclick="showPage('assist'); return false;">Get Expert Help</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="financial-chart">
+                    <div class="chart-bar"></div>
+                    <div class="chart-bar"></div>
+                    <div class="chart-bar"></div>
+                    <div class="chart-bar"></div>
+                    <div class="chart-bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editor Letter Section -->
+        <section class="editor-letter">
+            <div class="container">
+                <div class="editor-window">
+                    <div class="window-header">
+                        <div class="window-controls">
+                            <span class="control-dot red"></span>
+                            <span class="control-dot yellow"></span>
+                            <span class="control-dot green"></span>
+                        </div>
+                        <h2>A Letter from the Editor</h2>
+                    </div>
+                    <div class="window-content">
+                        <div class="letter-body">
+                            <p class="greeting">Dear Readers,</p>
+
+                            <p class="letter-text">
+                                We are <strong>Co-creating Thefynprint with you</strong>.<br>
+                                Your inputs are the essential building blocks of what Thefynprint becomes.
+                            </p>
+
+                            <p class="letter-text">
+                                We welcome you to tell us more about what you'd like Thefynprint team to cover.
+                            </p>
+
+                            <div class="highlight-section">
+                                <h3>Contribute to Thefynprint</h3>
+                                <p>Join our community and help us build the perfect financial resource for you.</p>
+                            </div>
+
+                            <div class="signature">
+                                <p>Sincerely yours,</p>
+                                <div class="signature-block">
+                                    <div class="signature-image">
+                                        <img src="https://images.livemint.com/img/2023/02/14/original/neil-borate.jpg" alt="Neil Borate" class="signature-photo">
+                                    </div>
+                                    <div class="signature-text">
+                                        <strong>Neil Borate</strong>
+                                        <span class="editor-title">Editor-in-Chief</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="letter-cta">
+                            <a href="https://docs.google.com/forms/d/1B9l-b5-zBq3yzn43bGDpoAGLXf2R-mZHucoi659RVjU/viewform?edit_requested=true" target="_blank" class="cta-btn">
+                                <span>Contribute / Join Community</span>
+                                <span class="arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Financial Compass Section -->
+        <section class="financial-compass">
+            <div class="container">
+                <h2>Your New Financial Compass</h2>
+                <p>From EPF to mutual funds, tax to insurance, loans to investments — Thefynprint is your destination for unbiased, authentic content and assistance when needed.</p>
+
+                <div class="compass-grid">
+                    <div class="compass-card">
+                        <div class="card-header">
+                            <img src="https://images.livemint.com/img/2023/02/14/original/neil-borate.jpg" alt="Neil Borate" class="card-author-photo">
+                            <h3>Curated by Neil Borate</h3>
+                        </div>
+                        <p>Expertly curated by Neil Borate, Editor-in-Chief, ensuring clarity and credibility.</p>
+                    </div>
+
+                    <div class="compass-card">
+                        <h3>Ask AI</h3>
+                        <p>Expert-trained AI agent to answer your financial queries instantly.</p>
+                    </div>
+
+                    <div class="compass-card">
+                        <h3>Webinars by Experts</h3>
+                        <p>Live sessions and recorded webinars to help you prepare for any financial situation.</p>
+                    </div>
+
+                    <div class="compass-card">
+                        <h3>Thefynprint Community</h3>
+                        <p>A supportive community to discuss questions, ideas, and personal finance challenges.</p>
+                    </div>
+                </div>
+
+                <div class="compass-cta">
+                    <a href="/categories.html" onclick="showPage('categories'); return false;" class="cta-btn">Browse Categories →</a>
+                </div>
+            </div>
+        </section>
+
+    <!-- Featured Content Section -->
+            <section class="featured-content" id="featured">
+                <div class="section-header">
+                    <h2 class="section-title">Start Learning Today</h2>
+                    <p class="section-subtitle">Bite-sized content to begin your financial journey</p>
+                </div>
+
+                <div class="carousel-container">
+                    <div class="carousel-wrapper">
+                        <div class="carousel-track" id="carouselTrack">
+                            <!-- Card 1 -->
+                            <div class="content-card">
+                                <div class="card-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&auto=format&fit=crop" alt="Credit Card Rewards" class="card-image">
+                                    <div class="video-play">
+                                        <div class="play-icon"></div>
+                                    </div>
+                                    <div class="card-badge">Credit Card</div>
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Mastering Your Money: Understanding the Real Value of Credit Card Rewards</h3>
+                                    <p class="card-description">Credit card rewards are perhaps one of the most ignored topics in personal finance, but understanding them can genuinely help you save a lot of money....</p>
+                                    <div class="card-stats">
+                                        <div class="stat-item">
+                                            <span>👍</span>
+                                            <span>1</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span>👁️</span>
+                                            <span>123</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="content-card">
+                                <div class="card-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&auto=format&fit=crop" alt="Will Planning" class="card-image">
+                                    <div class="card-badge">Will & Estate Planning</div>
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Step-by-Step Guide to Writing a Valid Will in India</h3>
+                                    <p class="card-description">How to ensure your wishes live on, legally and peacefully. Writing a Will is one of those things most people know they should do yet they delay it for...</p>
+                                    <div class="card-stats">
+                                        <div class="stat-item">
+                                            <span>👍</span>
+                                            <span>3</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span>👁️</span>
+                                            <span>374</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="content-card">
+                                <div class="card-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&auto=format&fit=crop" alt="Microcaps" class="card-image">
+                                    <div class="card-badge">Investment</div>
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">The story of Microcaps: Where the big money often hides</h3>
+                                    <p class="card-description">Did you know that Titan's market cap was just Rs 200 Crore in 1993? Today it's worth Rs 3.5 Lakh Crore. Understanding microcaps can unlock hidden opportunities...</p>
+                                    <div class="card-stats">
+                                        <div class="stat-item">
+                                            <span>👍</span>
+                                            <span>2</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span>👁️</span>
+                                            <span>475</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div class="content-card">
+                                <div class="card-image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&auto=format&fit=crop" alt="Tax Planning" class="card-image">
+                                    <div class="card-badge">Taxation</div>
+                                </div>
+                                <div class="card-content">
+                                    <h3 class="card-title">Tax Saving Strategies for Salaried Employees</h3>
+                                    <p class="card-description">Maximize your tax savings with these proven strategies. Learn about deductions, exemptions, and smart planning techniques...</p>
+                                    <div class="card-stats">
+                                        <div class="stat-item">
+                                            <span>👍</span>
+                                            <span>5</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <span>👁️</span>
+                                            <span>542</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <a href="/categories.html" class="cta-btn" onclick="showPage('categories'); return false;">Discover More Articles →</a>
+                </div>
+            </section>
+
+
+    <!-- FAQ Section -->
+            <section class="faq-section">
+                <div class="faq-container">
+                    <div class="faq-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop" alt="Team Collaboration" class="faq-image">
+                    </div>
+
+                    <div class="faq-content">
+                        <h2 class="faq-title">Frequently Asked Questions</h2>
+                        <p class="faq-subtitle">Everything you need to know about Thefynprint.</p>
+
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>What is Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    Thefynprint is a personal finance platform aiming to educate and inform investors about all things related to their money such as mutual funds, NPS, insurance, loans, credit cards, EPF, small saving schemes and global investing.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Who is part of the Thefynprint Team?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    Thefynprint is headed by Neil Borate, former Personal Finance Editor at Mint. Neil has approximately 10 years experience writing about personal finance including leading websites such as Value Research. He has degrees in Law and Economics and has passed the CFA Level 1 exam. Neil will be assisted by a team of financial journalists from diverse backgrounds dedicated to the goal of investor awareness and education.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Why should I read Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    You should read Thefynprint in order to get content and information that is: Deeply researched and based on quantitative and qualitative data, Unbiased and unaffected by commercial considerations, Non clickbaity and focused more on problem solving.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>What will I not get on Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    If you are looking for stock tips or trading calls, Thefynprint is not for you.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>What is the philosophy of Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    At Thefynprint, we believe personal finance should be transparent and accessible. We demystify the fine print that others miss, providing not just guidance but hands-on assistance. Our mission is to empower you with genuine solutions and the education you need.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Can I contribute to/write for Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    Yes, you can. Drop a mail with a few paragraphs about yourself and the subject you wish to write on. Generally, our guest columns will be 800 words and accompanied by data through a table or chart. These columns are a matter of editorial discretion. You cannot 'pay' for them - we will accept or reject them on merits. You can drop a mail to Editor@thefynprint.com
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Can I partner with Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    Yes, you can. We will look to find appropriate business partners in various financial domains such as tax advisory, wealth management, insurance, mutual funds, international investing and others. Drop a mail at Editor@thefynprint.com.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Who owns Thefynprint?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    Thefynprint is owned by Finright Technologies, a personal finance solutions company. Finright currently focuses on EPF and may solve other pain-points in the future.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Will Thefynprint do paid content?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    No. Although Thefynprint may enter into brand sponsorship agreements, these will be transparently disclosed and labelled appropriately. However all sponsors/partners are notified that editorial content cannot be influenced by these tie-ups.
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <div class="accordion-header" onclick="toggleAccordion(this)">
+                                    <span>Is Thefynprint regulated by Sebi?</span>
+                                    <span class="accordion-icon">▼</span>
+                                </div>
+                                <div class="accordion-content">
+                                    No. As a media and financial education platform, Thefynprint is not regulated by Sebi. Thefynprint does not and will not deliver investment advice on any securities regulated by Sebi for consideration. Any content on Thefynprint is for educational purposes only and should not be construed as investment advice. Readers are strongly encouraged to seek advice from a Sebi Registered Investment Advisor (RIA) before making an investment decision. Thefynprint may deliver general education and guidance on topics such as retirement planning, insurance, credit cards, loans, international investing.
+                                </div>
+                            </div>
+                        </div>
+
+                        <p style="margin-top: 1.5rem; color: #666; font-size: 0.95rem;">
+                            Have more questions? Email us at <a href="mailto:editor@thefynprint.com" style="color: #667eea; text-decoration: none; font-weight: 600;">editor@thefynprint.com</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <footer>
+            <div class="footer-content">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <div class="footer-logo">The Fynprint</div>
+                        <p>Your trusted partner in financial clarity and growth. Demystifying the fine print that others miss.</p>
+                        <p style="margin-top: 2rem; font-size: 0.9rem;">© 2025 By Finright Technologies Pvt Ltd</p>
+                    </div>
+
+                    <div class="footer-section">
+                        <h3>Useful Links</h3>
+                        <ul class="footer-links-list">
+                            <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
+                            <li><a href="#" onclick="showPage('categories'); return false;">Discover</a></li>
+                            <li><a href="#" onclick="showPage('assist'); return false;">Assist</a></li>
+                            <li><a href="dailydigest.html" onclick="showPage('dailydigest'); return false;">Daily Digest</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h3>Stay Updated</h3>
+                        <p>Subscribe to never miss an update</p>
+                        <div class="subscribe-form">
+                            <input type="email" class="subscribe-input" placeholder="Your email address">
+                            <button class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h3>Contact Us</h3>
+                        <p><a href="mailto:editor@thefynprint.com" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">editor@thefynprint.com</a></p>
+                        <h3 style="margin-top: 2rem;">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-icon" title="Facebook">📘</a>
+                            <a href="#" class="social-icon" title="Twitter">🐦</a>
+                            <a href="#" class="social-icon" title="LinkedIn">💼</a>
+                            <a href="#" class="social-icon" title="Instagram">📷</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>All content is for educational purposes only and should not be construed as investment advice.</p>
+                </div>
+            </div>
+        </footer>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">&times;</button>
+
+            <div style="text-align: center; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #eee;">
+                <img
+                        src="https://pbs.twimg.com/profile_images/1952643242048012288/07Yc_rB4_400x400.jpg"
+                        alt="The Fynprint Logo"
+                        style="height: 48px; width: 48px; border-radius: 50%; object-fit: cover; margin-bottom: 12px;"
+                >
+                <h2 style="font-size: 1.5rem; color: #333; margin-bottom: 4px;">Get Notified</h2>
+                <p style="color: #666; font-size: 0.95rem; line-height: 1.4;">Never miss an update from Thefynprint. Subscribe below or login.</p>
+            </div>
+            <h2 id="modalTitle" style="display: none;">Subscribe / Login</h2>
+            <div id="loginForm">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" id="email">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" id="password">
+                </div>
+                <button class="submit-btn" onclick="handleAuth()">Continue</button>
+                <p style="text-align: center; margin-top: 1.5rem; color: #666;">
+                    Don't have an account? <a href="#" style="color: #667eea; font-weight: 600; text-decoration: none;" onclick="switchToSignup(); return false;">Sign Up</a>
+                </p>
+            </div>
+
+            <div id="signupForm" style="display: none;">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" id="fullname">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" id="signupEmail">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" id="signupPassword">
+                </div>
+                <button class="submit-btn" onclick="handleSignup()">Create Account</button>
+                <p style="text-align: center; margin-top: 1.5rem; color: #666;">
+                    Already have an account? <a href="#" style="color: #667eea; font-weight: 600; text-decoration: none;" onclick="switchToLogin(); return false;">Login</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    </body>
+    </html>

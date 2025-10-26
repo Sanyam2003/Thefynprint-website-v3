@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Fynprint — Daily Digest</title>
+  <link rel="icon" type="image/png" href="https://pbs.twimg.com/profile_images/1952643242048012288/07Yc_rB4_400x400.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav>
+        <div class="logo" onclick="showPage('home')">
+            <img src="https://thefynprint.com/lovable-uploads/2d45625d-55cd-4172-b674-cd57c47842ef.png" alt="The Fynprint Logo" class="logo-image">
+            <span class="logo-text">The Fynprint</span>
+        </div>
+        
+        <div class="nav-center">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    placeholder="Search financial articles, guides..."
+                    id="searchInput"
+                    oninput="handleSearch()"
+                />
+                <span class="search-icon">🔍</span>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" onclick="showPage('home'); return false;">Home</a>
+            <a href="categories.html" onclick="showPage('categories'); return false;">Discover</a>
+            <a href="assist.html" onclick="showPage('assist'); return false;">Assist</a>
+            <a href="#" onclick="openModal(); return false;">My Account</a>
+            <a href="dailydigest.html" onclick="showPage('dailydigest'); return false;">Daily Digest</a>
+        </div>
+    </nav>
+
+<main>
+    <!-- Daily Digest Header -->
+    <section class="digest-header-section">
+        <div class="container">
+            <div class="digest-header">
+                <h1>Daily Digest</h1>
+                <p>Your curated financial insights and expert updates</p>
+            </div>
+            
+            <!-- Date Navigation -->
+            <div class="date-navigation">
+                <div class="date-list">
+                    <div class="date-item active">25 October 2025</div>
+                    <div class="date-item">24 October 2025</div>
+                    <div class="date-item">23 October 2025</div>
+                    <div class="date-item">October 2025</div>
+                    <div class="date-item">September 2025</div>
+                    <div class="date-item">August 2025</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Today's Articles -->
+    <section class="daily-articles">
+        <div class="container">
+            <div class="current-date">
+                <h2>25 October 2025</h2>
+            </div>
+            
+            <!-- Featured Article -->
+            <div class="article-card featured">
+                <div class="article-content">
+                    <h3>Step-by-Step Guide to Writing a Valid Will in India</h3>
+                    <p>How to ensure your wishes live on, legally and peacefully. Writing a Will is one of those things most people know they should do yet they delay it for years. It feels distant, maybe even uncomfortable. But not making one can be the biggest mistake of all. In India, when someone dies intestate (without a Will) their assets are divided according to...</p>
+                    <a href="#" class="read-more-link">Read full article →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TFP Assist Section -->
+    <section class="tfp-assist-section">
+        <div class="container">
+            <div class="assist-header">
+                <h2>TFP Assist is now <span class="live-badge">Live</span></h2>
+                <p>Expert Assistance for Your Personal Finance</p>
+            </div>
+            
+            <div class="assist-services">
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Provident Fund (EPF & EPS)</h3>
+                        <p>Get expert help on everything EPF</p>
+                    </div>
+                    <div class="service-features">
+                        <div class="feature-item">✓ 1:1 Call with PF Expert</div>
+                        <div class="feature-item">✓ Detailed PF Account Assessment</div>
+                        <div class="feature-item">✓ Clear Plan of Action</div>
+                    </div>
+                    <a href="#" class="service-btn">Get Help →</a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Asset Transmission</h3>
+                        <p>Asset and estate planning simplified</p>
+                    </div>
+                    <div class="service-features">
+                        <div class="feature-item">✓ Personalised asset claim assistance</div>
+                        <div class="feature-item">✓ Identify and collate all Assets</div>
+                        <div class="feature-item">✓ Succession / Legal Heir Certificate</div>
+                    </div>
+                    <a href="#" class="service-btn">Get Help →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Webinar Section -->
+    <section class="webinar-section">
+        <div class="container">
+            <div class="webinar-header">
+                <h2>Looking for some answers? Following webinars can help you.</h2>
+            </div>
+            
+            <div class="webinar-card">
+                <div class="webinar-content">
+                    <h3>Want to make your investments truly global?</h3>
+                    <div class="webinar-details">
+                        <div class="webinar-date">October 30, 2025, 08:00 PM</div>
+                        <div class="webinar-seats">unlimited seats available</div>
+                    </div>
+                    <div class="webinar-speaker">
+                        <img src="https://images.livemint.com/img/2023/02/14/original/neil-borate.jpg" alt="Neil Borate" class="speaker-photo">
+                        <div class="speaker-info">
+                            <strong>Neil Borate</strong>
+                        </div>
+                    </div>
+                    <a href="#" class="register-btn">Register</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Never miss any update</h2>
+                <div class="subscribe-status">
+                    <span class="status-text">You are subscribed</span>
+                </div>
+                <div class="newsletter-actions">
+                    <a href="#" class="action-link">Unsubscribe from Thefynprint</a>
+                    <a href="#" class="action-link">Subscribe to Thefynprint</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-logo">The Fynprint</div>
+                    <p>© 2025 By Finright Technologies Pvt Ltd</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Useful Links</h3>
+                    <ul class="footer-links-list">
+                        <li><a href="index.html" onclick="showPage('home'); return false;">Home</a></li>
+                        <li><a href="categories.html" onclick="showPage('categories'); return false;">Discover</a></li>
+                        <li><a href="assist.html" onclick="showPage('assist'); return false;">Assist</a></li>
+                        <li><a href="dailydigest.html" onclick="showPage('dailydigest'); return false;">Daily Digest</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to never miss an update</p>
+                    <div class="subscribe-form">
+                        <input type="email" class="subscribe-input" placeholder="Your email address">
+                        <button class="subscribe-btn">Subscribe</button>
+                    </div>
+                    <div class="footer-actions">
+                        <a href="#" class="footer-action-link">Unsubscribe</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact us at:</h3>
+                    <p><a href="mailto:editor@thefynprint.com" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">editor@Thefynprint.com</a></p>
+                    <h3 style="margin-top: 2rem;">Follow us on:</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="Website">🌐</a>
+                        <a href="#" class="social-icon" title="LinkedIn">💼</a>
+                        <a href="#" class="social-icon" title="Twitter">🐦</a>
+                        <a href="#" class="social-icon" title="Facebook">📘</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Finright Technologies Pvt Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<div id="authModal" class="modal">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+
+        <div style="text-align: center; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #eee;">
+            <img
+                    src="https://pbs.twimg.com/profile_images/1952643242048012288/07Yc_rB4_400x400.jpg"
+                    alt="The Fynprint Logo"
+                    style="height: 48px; width: 48px; border-radius: 50%; object-fit: cover; margin-bottom: 12px;"
+            >
+            <h2 style="font-size: 1.5rem; color: #333; margin-bottom: 4px;">Get Notified</h2>
+            <p style="color: #666; font-size: 0.95rem; line-height: 1.4;">Never miss an update from Thefynprint. Subscribe below or login.</p>
+        </div>
+        <h2 id="modalTitle" style="display: none;">Subscribe / Login</h2>
+        <div id="loginForm">
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" id="email">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" id="password">
+            </div>
+            <button class="submit-btn" onclick="handleAuth()">Continue</button>
+            <p style="text-align: center; margin-top: 1.5rem; color: #666;">
+                Don't have an account? <a href="#" style="color: #667eea; font-weight: 600; text-decoration: none;" onclick="switchToSignup(); return false;">Sign Up</a>
+            </p>
+        </div>
+
+        <div id="signupForm" style="display: none;">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" id="fullname">
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" id="signupEmail">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" id="signupPassword">
+            </div>
+            <button class="submit-btn" onclick="handleSignup()">Create Account</button>
+            <p style="text-align: center; margin-top: 1.5rem; color: #666;">
+                Already have an account? <a href="#" style="color: #667eea; font-weight: 600; text-decoration: none;" onclick="switchToLogin(); return false;">Login</a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+function subscribeDigest() {
+    const email = document.getElementById('digestEmail').value;
+    const name = document.getElementById('digestName').value;
+    const interests = Array.from(document.querySelectorAll('.interest-checkboxes input:checked')).map(cb => cb.value);
+    
+    if (email) {
+        alert('Thank you for subscribing to Daily Digest! You will receive your first digest tomorrow morning.');
+        // Here you would typically send the data to your backend
+    } else {
+        alert('Please enter your email address.');
+    }
+}
+</script>
+</body>
+</html>
+
